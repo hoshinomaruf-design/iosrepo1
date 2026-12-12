@@ -6,6 +6,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
+            - name: Install xtool
+        run: brew install xtool-org/tap/xtool
       - name: Build IPA
         run: |
           chmod +x scripts/build-ipa.sh
